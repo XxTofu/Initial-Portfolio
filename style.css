@@ -46,7 +46,7 @@ button.botao {
     font-family: inherit;
 }
 
-/*  Ícones (linguagens e sistemas)  */
+/*  Icons  */
 .skills {
     display: flex;
     justify-content: center;
@@ -67,7 +67,7 @@ button.botao {
     transform: scale(1.15);
 }
 
-/*  Perfil do GitHub  */
+/* GitHub Profile */
 .perfil {
     display: flex;
     align-items: center;
@@ -89,7 +89,7 @@ button.botao {
     margin: 0 0 8px;
 }
 
-/*  Gráfico de atividade  */
+/*  Activitie Graph  */
 .atividade-scroll {
     max-width: 100%;
     overflow-x: auto;
@@ -106,7 +106,7 @@ button.botao {
     box-sizing: border-box;
 }
 
-/*  Barra de linguagens  */
+/*  Languages bar  */
 .barra {
     display: flex;
     height: 10px;
@@ -130,7 +130,7 @@ button.botao {
     font-size: 14px;
 }
 
-/*  README do perfil  */
+/*  README  */
 .readme-about {
     max-width: 900px;
     margin: 24px auto 36px;
@@ -169,7 +169,7 @@ button.botao {
     box-sizing: border-box;
 }
 
-/* Cartões de projetos */
+/* Projects Cards */
 .cards {
     display: flex;
     justify-content: center;
@@ -196,7 +196,7 @@ button.botao {
     margin-top: 0;
 }
 
-/*  Caixa de detalhes (popup)  */
+/*  Details (popup)  */
 dialog#detalhes {
     color-scheme: dark;
     width: min(92vw, 760px);
@@ -243,7 +243,7 @@ dialog#detalhes::backdrop {
     margin-top: 20px;
 }
 
-/* README dentro do popup */
+/* README (popup) */
 .readme {
     margin-top: 20px;
     padding-top: 16px;
@@ -300,13 +300,13 @@ dialog#detalhes::backdrop {
     border-top: 1px solid #2a2a2a;
 }
 
-/*  Contactos  */
+/*  Contacts  */
 .contactos {
     margin: 40px 0 20px;
     text-align: center;
 }
 
-/*  Telemóvel  */
+/*  Phone  */
 @media (max-width: 700px) {
     body {
         padding: 12px;
