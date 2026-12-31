@@ -1,7 +1,7 @@
-const USER = "XxTofu";
+const USER = ; //User Name
 
 // Repositories that should NOT appear on the site (exact repo names)
-const ESCONDER = ["MyBot", "XxTofu"];
+const ESCONDER = [];
 
 // Creates an element with text (textContent avoids injecting outside HTML)
 function criar(tag, texto, classe) {
@@ -40,8 +40,7 @@ function mensagemErro(e, texto) {
   return texto;
 }
 
-/*GitHub profile  */
-
+//GitHub Profile
 async function carregarPerfil() {
   const caixa = document.getElementById("perfil");
   if (!caixa) return;
@@ -74,7 +73,7 @@ async function carregarPerfil() {
   }
 }
 
-/*README inside the details box */
+//README inside the details box
 
 // Turns a relative link/image from a README into an absolute GitHub URL
 function resolverURL(url, r, tipo) {
@@ -160,7 +159,7 @@ async function mostrarReadme(r, caixa) {
   }
 }
 
-/* Project cards + details box */
+// Project cards + details box
 
 function criarCartao(r) {
   const card = criar("div", null, "card");
@@ -273,7 +272,7 @@ async function carregarProjetos() {
   }
 }
 
-/*Languages bar*/
+//Languages bar
 
 function mostrarLinguagens(repos) {
   const caixa = document.getElementById("linguagens");
@@ -314,7 +313,7 @@ function mostrarLinguagens(repos) {
   caixa.append(barra, legenda);
 }
 
-/*Profile README */
+//Profile README
 
 async function carregarReadmePerfil() {
   const caixa = document.getElementById("readme-github");
